@@ -1,0 +1,56 @@
+{
+  "dataset_source": "Kaggle CIC-IDS2017 (Real, BENIGN-only)",
+  "architecture": {
+    "autoencoder": "PyTorch Deep Bottleneck Autoencoder (35 -> 24 -> 12 -> 6 -> 12 -> 24 -> 35)",
+    "isolation_forest": "IsolationForest (n_estimators=200, max_samples=256, contamination=0.02)",
+    "fusion_formula": "0.60 * Autoencoder_Score + 0.40 * IsolationForest_Score",
+    "training_samples_benign_only": 12750,
+    "train_time_sec": 2.92
+  },
+  "calibration": {
+    "ae_mse_p50": 0.00967,
+    "ae_mse_p95": 0.13787,
+    "ae_mse_p99": 0.56366,
+    "anomaly_threshold_score": 65.0
+  },
+  "training_loss_curve": [
+    1.122917,
+    0.828654,
+    0.717168,
+    0.658908,
+    0.628493,
+    0.607553,
+    0.592342,
+    0.574206,
+    0.553096,
+    0.532183,
+    0.514103,
+    0.498366,
+    0.480416,
+    0.462321,
+    0.455644,
+    0.446927,
+    0.436857,
+    0.432379,
+    0.423947,
+    0.413665
+  ],
+  "unseen_attack_eval": {
+    "autoencoder_roc_auc": 0.8236,
+    "iforest_roc_auc": 0.767,
+    "hybrid_roc_auc": 0.7914,
+    "hybrid_f1": 0.5025,
+    "hybrid_precision": 0.9362,
+    "hybrid_recall": 0.3434
+  },
+  "novel_zero_day_eval": {
+    "vectors": [
+      "Slowloris-over-TLS",
+      "Encrypted C2 Exfiltration Tunnel"
+    ],
+    "autoencoder_roc_auc": 1.0,
+    "iforest_roc_auc": 0.8916,
+    "hybrid_roc_auc": 0.9888,
+    "zero_day_recall": 1.0
+  }
+}

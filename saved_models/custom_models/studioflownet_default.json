@@ -1,0 +1,563 @@
+{
+  "model_id": "studioflownet_default",
+  "model_name": "StudioFlowNet-Default",
+  "display_name": "StudioFlowNet-Default (Custom)",
+  "created_at": "2026-12-20T12:06:20.399772+00:00",
+  "dataset_id": "cic_real_60k",
+  "dataset_name": "Kaggle CIC-IDS2017 (Real, 60k stratified)",
+  "samples_used": 60143,
+  "train_size": 40596,
+  "val_size": 4511,
+  "test_size": 15036,
+  "train_time_sec": 10.84,
+  "total_params": 59740,
+  "trainable_params": 59740,
+  "config": {
+    "model_name": "StudioFlowNet-Default",
+    "dataset_id": "cic_50k",
+    "hidden_dim_1": 128,
+    "hidden_dim_2": 64,
+    "activation": "relu",
+    "dropout": 0.2,
+    "use_conv1d": true,
+    "use_attention": true,
+    "weight_init": "xavier",
+    "epochs": 10,
+    "lr": 0.001,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "feature_weights": {
+      "rate_throughput": 1.0,
+      "tcp_flags": 1.0,
+      "packet_sizes": 1.0,
+      "timing_iat": 1.0,
+      "port_structure": 1.0
+    },
+    "lock_feature_weights": false,
+    "class_weights": {
+      "BENIGN": 1.0,
+      "DDoS-HTTP_Flood": 1.0,
+      "DDoS-SYN_Flood": 1.0,
+      "PortScan": 1.0,
+      "Web_Attack-BruteForce": 1.0,
+      "Web_Attack-SQLi": 1.0
+    }
+  },
+  "metrics": {
+    "accuracy": 97.07,
+    "f1_weighted": 97.08,
+    "f1_macro": 96.14,
+    "precision_weighted": 97.15,
+    "recall_weighted": 97.07,
+    "roc_auc": 0.9978,
+    "inference_latency_ms": 0.0023
+  },
+  "per_class_metrics": {
+    "BENIGN": {
+      "precision": 98.28,
+      "recall": 93.94,
+      "f1": 96.06,
+      "support": 5000
+    },
+    "DDoS-HTTP_Flood": {
+      "precision": 97.63,
+      "recall": 98.92,
+      "f1": 98.27,
+      "support": 2500
+    },
+    "DDoS-SYN_Flood": {
+      "precision": 99.76,
+      "recall": 99.88,
+      "f1": 99.82,
+      "support": 2500
+    },
+    "PortScan": {
+      "precision": 97.04,
+      "recall": 99.72,
+      "f1": 98.36,
+      "support": 2500
+    },
+    "Web_Attack-BruteForce": {
+      "precision": 94.05,
+      "recall": 96.4,
+      "f1": 95.21,
+      "support": 2000
+    },
+    "Web_Attack-SQLi": {
+      "precision": 84.22,
+      "recall": 94.59,
+      "f1": 89.1,
+      "support": 536
+    }
+  },
+  "confusion_matrix": [
+    [
+      4697,
+      51,
+      3,
+      69,
+      98,
+      82
+    ],
+    [
+      16,
+      2473,
+      1,
+      2,
+      7,
+      1
+    ],
+    [
+      1,
+      1,
+      2497,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      3,
+      2,
+      2493,
+      0,
+      0
+    ],
+    [
+      54,
+      1,
+      0,
+      5,
+      1928,
+      12
+    ],
+    [
+      9,
+      4,
+      0,
+      0,
+      16,
+      507
+    ]
+  ],
+  "classes": [
+    "BENIGN",
+    "DDoS-HTTP_Flood",
+    "DDoS-SYN_Flood",
+    "PortScan",
+    "Web_Attack-BruteForce",
+    "Web_Attack-SQLi"
+  ],
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3176,
+      "val_loss": 0.1625,
+      "train_acc": 89.53,
+      "val_acc": 94.35
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1621,
+      "val_loss": 0.1532,
+      "train_acc": 94.5,
+      "val_acc": 94.9
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1422,
+      "val_loss": 0.1416,
+      "train_acc": 94.94,
+      "val_acc": 94.99
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1337,
+      "val_loss": 0.1449,
+      "train_acc": 95.28,
+      "val_acc": 94.37
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1231,
+      "val_loss": 0.1281,
+      "train_acc": 95.48,
+      "val_acc": 95.12
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1155,
+      "val_loss": 0.1183,
+      "train_acc": 95.75,
+      "val_acc": 96.14
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1089,
+      "val_loss": 0.1097,
+      "train_acc": 96.02,
+      "val_acc": 96.32
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.1034,
+      "val_loss": 0.1057,
+      "train_acc": 96.33,
+      "val_acc": 96.12
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0987,
+      "val_loss": 0.0998,
+      "train_acc": 96.59,
+      "val_acc": 96.5
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0961,
+      "val_loss": 0.0983,
+      "train_acc": 96.6,
+      "val_acc": 96.59
+    }
+  ],
+  "weight_comparison": [
+    {
+      "group_id": "rate_throughput",
+      "label_tr": "Paket hızı ve bant genişliği",
+      "label_en": "Packet rate & bandwidth",
+      "initial_weight": 1.0,
+      "learned_weight": 1.088,
+      "delta": 0.088
+    },
+    {
+      "group_id": "tcp_flags",
+      "label_tr": "TCP bayrakları",
+      "label_en": "TCP flags",
+      "initial_weight": 1.0,
+      "learned_weight": 0.955,
+      "delta": -0.045
+    },
+    {
+      "group_id": "packet_sizes",
+      "label_tr": "Paket boyutları ve yayılım",
+      "label_en": "Packet sizes & spread",
+      "initial_weight": 1.0,
+      "learned_weight": 1.044,
+      "delta": 0.044
+    },
+    {
+      "group_id": "timing_iat",
+      "label_tr": "Zamanlama ve aralıklar",
+      "label_en": "Timing & inter-arrival gaps",
+      "initial_weight": 1.0,
+      "learned_weight": 1.052,
+      "delta": 0.052
+    },
+    {
+      "group_id": "port_structure",
+      "label_tr": "Port ve trafik dengesi",
+      "label_en": "Port & traffic balance",
+      "initial_weight": 1.0,
+      "learned_weight": 1.217,
+      "delta": 0.217
+    }
+  ],
+  "per_feature_weights": [
+    {
+      "feature": "Destination_Port",
+      "group_id": "port_structure",
+      "initial_weight": 1.0,
+      "learned_weight": 1.034,
+      "delta": 0.034
+    },
+    {
+      "feature": "Flow_Duration",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 0.957,
+      "delta": -0.043
+    },
+    {
+      "feature": "Total_Fwd_Packets",
+      "group_id": "port_structure",
+      "initial_weight": 1.0,
+      "learned_weight": 1.362,
+      "delta": 0.362
+    },
+    {
+      "feature": "Total_Backward_Packets",
+      "group_id": "port_structure",
+      "initial_weight": 1.0,
+      "learned_weight": 1.204,
+      "delta": 0.204
+    },
+    {
+      "feature": "Total_Length_of_Fwd_Packets",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.019,
+      "delta": 0.019
+    },
+    {
+      "feature": "Total_Length_of_Bwd_Packets",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.0,
+      "delta": -0.0
+    },
+    {
+      "feature": "Fwd_Packet_Length_Max",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.103,
+      "delta": 0.103
+    },
+    {
+      "feature": "Fwd_Packet_Length_Min",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.239,
+      "delta": 0.239
+    },
+    {
+      "feature": "Fwd_Packet_Length_Mean",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.072,
+      "delta": 0.072
+    },
+    {
+      "feature": "Fwd_Packet_Length_Std",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.096,
+      "delta": 0.096
+    },
+    {
+      "feature": "Bwd_Packet_Length_Max",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 0.963,
+      "delta": -0.037
+    },
+    {
+      "feature": "Bwd_Packet_Length_Min",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 1.149,
+      "delta": 0.149
+    },
+    {
+      "feature": "Bwd_Packet_Length_Mean",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 0.971,
+      "delta": -0.029
+    },
+    {
+      "feature": "Bwd_Packet_Length_Std",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 0.982,
+      "delta": -0.018
+    },
+    {
+      "feature": "Flow_Bytes_s",
+      "group_id": "rate_throughput",
+      "initial_weight": 1.0,
+      "learned_weight": 1.032,
+      "delta": 0.032
+    },
+    {
+      "feature": "Flow_Packets_s",
+      "group_id": "rate_throughput",
+      "initial_weight": 1.0,
+      "learned_weight": 1.064,
+      "delta": 0.064
+    },
+    {
+      "feature": "Flow_IAT_Mean",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 1.088,
+      "delta": 0.088
+    },
+    {
+      "feature": "Flow_IAT_Std",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 1.069,
+      "delta": 0.069
+    },
+    {
+      "feature": "Flow_IAT_Max",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 0.944,
+      "delta": -0.056
+    },
+    {
+      "feature": "Flow_IAT_Min",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 1.206,
+      "delta": 0.206
+    },
+    {
+      "feature": "Fwd_IAT_Total",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 0.977,
+      "delta": -0.023
+    },
+    {
+      "feature": "Bwd_IAT_Total",
+      "group_id": "timing_iat",
+      "initial_weight": 1.0,
+      "learned_weight": 1.123,
+      "delta": 0.123
+    },
+    {
+      "feature": "Fwd_Header_Length",
+      "group_id": "port_structure",
+      "initial_weight": 1.0,
+      "learned_weight": 1.428,
+      "delta": 0.428
+    },
+    {
+      "feature": "Bwd_Header_Length",
+      "group_id": "port_structure",
+      "initial_weight": 1.0,
+      "learned_weight": 1.274,
+      "delta": 0.274
+    },
+    {
+      "feature": "Fwd_Packets_s",
+      "group_id": "rate_throughput",
+      "initial_weight": 1.0,
+      "learned_weight": 1.115,
+      "delta": 0.115
+    },
+    {
+      "feature": "Bwd_Packets_s",
+      "group_id": "rate_throughput",
+      "initial_weight": 1.0,
+      "learned_weight": 1.143,
+      "delta": 0.143
+    },
+    {
+      "feature": "Packet_Length_Variance",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 0.989,
+      "delta": -0.011
+    },
+    {
+      "feature": "FIN_Flag_Count",
+      "group_id": "tcp_flags",
+      "initial_weight": 1.0,
+      "learned_weight": 0.929,
+      "delta": -0.071
+    },
+    {
+      "feature": "SYN_Flag_Count",
+      "group_id": "tcp_flags",
+      "initial_weight": 1.0,
+      "learned_weight": 1.0,
+      "delta": -0.0
+    },
+    {
+      "feature": "RST_Flag_Count",
+      "group_id": "tcp_flags",
+      "initial_weight": 1.0,
+      "learned_weight": 1.0,
+      "delta": -0.0
+    },
+    {
+      "feature": "PSH_Flag_Count",
+      "group_id": "tcp_flags",
+      "initial_weight": 1.0,
+      "learned_weight": 0.906,
+      "delta": -0.094
+    },
+    {
+      "feature": "ACK_Flag_Count",
+      "group_id": "tcp_flags",
+      "initial_weight": 1.0,
+      "learned_weight": 0.896,
+      "delta": -0.104
+    },
+    {
+      "feature": "URG_Flag_Count",
+      "group_id": "tcp_flags",
+      "initial_weight": 1.0,
+      "learned_weight": 1.0,
+      "delta": -0.0
+    },
+    {
+      "feature": "Down_Up_Ratio",
+      "group_id": "port_structure",
+      "initial_weight": 1.0,
+      "learned_weight": 0.998,
+      "delta": -0.002
+    },
+    {
+      "feature": "Average_Packet_Size",
+      "group_id": "packet_sizes",
+      "initial_weight": 1.0,
+      "learned_weight": 0.944,
+      "delta": -0.056
+    }
+  ],
+  "architecture_layers": [
+    {
+      "name": "Input Flow Features",
+      "type": "Input",
+      "output_shape": "(35,)",
+      "params": 0,
+      "active": true
+    },
+    {
+      "name": "Feature Weight Gate (Learnable)",
+      "type": "ElementwiseScale",
+      "output_shape": "(35,)",
+      "params": 35,
+      "active": true
+    },
+    {
+      "name": "1D-CNN Local Pattern Branch",
+      "type": "Conv1d(1→16→32) + Concat",
+      "output_shape": "(67,)",
+      "params": 1728,
+      "active": true
+    },
+    {
+      "name": "SE-Attention Feature Gate",
+      "type": "SqueezeExcitation",
+      "output_shape": "(67,)",
+      "params": 2227,
+      "active": true
+    },
+    {
+      "name": "Hidden Residual Block 1 (RELU)",
+      "type": "ResidualDense + LayerNorm + Dropout",
+      "output_shape": "(128,)",
+      "params": 34432,
+      "active": true
+    },
+    {
+      "name": "Hidden Residual Block 2 (RELU)",
+      "type": "ResidualDense + LayerNorm + Dropout",
+      "output_shape": "(64,)",
+      "params": 20928,
+      "active": true
+    },
+    {
+      "name": "Traffic Class Output Head",
+      "type": "Linear + Softmax",
+      "output_shape": "(6,)",
+      "params": 390,
+      "active": true
+    }
+  ]
+}

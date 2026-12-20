@@ -1,0 +1,693 @@
+{
+  "timestamp": "2026-12-20T15:09:22",
+  "dataset": {
+    "input_file": "UNSW_NB15_testing-set.csv",
+    "input_path": "C:\\Users\\berkh\\.gemini\\antigravity\\scratch\\flowguard-ai\\data\\unsw_nb15\\UNSW_NB15_testing-set.csv",
+    "raw_rows": 175341,
+    "evaluated_rows": 15000,
+    "matched_features": 13,
+    "imputed_features": 22,
+    "label_column": "attack_cat",
+    "canonical_class_distribution": {
+      "BENIGN": 4791,
+      "DDoS-HTTP_Flood": 1049,
+      "DDoS-SYN_Flood": 3422,
+      "PortScan": 2624,
+      "Web_Attack-SQLi": 3114
+    }
+  },
+  "zero_shot_models": [
+    {
+      "model_name": "DeepFlowGuardNet (Self-Model)",
+      "latency_ms": 0.0044,
+      "throughput_fps": 228602,
+      "threats_detected": 2423,
+      "total_evaluated": 15000,
+      "accuracy": 20.08,
+      "f1_weighted": 11.12,
+      "f1_macro": 5.83,
+      "precision_weighted": 28.45,
+      "recall_weighted": 20.08,
+      "confusion_matrix": [
+        [
+          3003,
+          0,
+          0,
+          1692,
+          96,
+          0
+        ],
+        [
+          1002,
+          0,
+          0,
+          35,
+          12,
+          0
+        ],
+        [
+          3409,
+          0,
+          0,
+          11,
+          2,
+          0
+        ],
+        [
+          2616,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2547,
+          0,
+          0,
+          505,
+          61,
+          1
+        ]
+      ],
+      "binary_attack_accuracy": 24.25,
+      "binary_attack_f1": 10.05,
+      "binary_attack_recall": 6.22
+    },
+    {
+      "model_name": "Random Forest",
+      "latency_ms": 0.0026,
+      "throughput_fps": 386808,
+      "threats_detected": 0,
+      "total_evaluated": 15000,
+      "accuracy": 31.94,
+      "f1_weighted": 15.46,
+      "f1_macro": 9.68,
+      "precision_weighted": 10.2,
+      "recall_weighted": 31.94,
+      "confusion_matrix": [
+        [
+          4791,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1049,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3422,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2624,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3114,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "binary_attack_accuracy": 31.94,
+      "binary_attack_f1": 0.0,
+      "binary_attack_recall": 0.0
+    },
+    {
+      "model_name": "XGBoost",
+      "latency_ms": 0.002,
+      "throughput_fps": 502539,
+      "threats_detected": 0,
+      "total_evaluated": 15000,
+      "accuracy": 31.94,
+      "f1_weighted": 15.46,
+      "f1_macro": 9.68,
+      "precision_weighted": 10.2,
+      "recall_weighted": 31.94,
+      "confusion_matrix": [
+        [
+          4791,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1049,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3422,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2624,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3114,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "binary_attack_accuracy": 31.94,
+      "binary_attack_f1": 0.0,
+      "binary_attack_recall": 0.0
+    },
+    {
+      "model_name": "LightGBM",
+      "latency_ms": 0.005,
+      "throughput_fps": 200608,
+      "threats_detected": 6019,
+      "total_evaluated": 15000,
+      "accuracy": 23.61,
+      "f1_weighted": 16.43,
+      "f1_macro": 8.57,
+      "precision_weighted": 12.6,
+      "recall_weighted": 23.61,
+      "confusion_matrix": [
+        [
+          3542,
+          0,
+          0,
+          0,
+          1249,
+          0
+        ],
+        [
+          614,
+          0,
+          0,
+          0,
+          435,
+          0
+        ],
+        [
+          2052,
+          0,
+          0,
+          0,
+          1370,
+          0
+        ],
+        [
+          1039,
+          0,
+          0,
+          0,
+          1585,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1734,
+          0,
+          0,
+          0,
+          1380,
+          0
+        ]
+      ],
+      "binary_attack_accuracy": 55.41,
+      "binary_attack_f1": 58.79,
+      "binary_attack_recall": 46.72
+    },
+    {
+      "model_name": "MLP (Scikit-Learn)",
+      "latency_ms": 0.0005,
+      "throughput_fps": 1966749,
+      "threats_detected": 292,
+      "total_evaluated": 15000,
+      "accuracy": 32.63,
+      "f1_weighted": 17.34,
+      "f1_macro": 11.46,
+      "precision_weighted": 20.76,
+      "recall_weighted": 32.63,
+      "confusion_matrix": [
+        [
+          4748,
+          0,
+          0,
+          0,
+          0,
+          43
+        ],
+        [
+          1027,
+          0,
+          0,
+          0,
+          0,
+          22
+        ],
+        [
+          3422,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2545,
+          0,
+          0,
+          0,
+          0,
+          79
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2966,
+          2,
+          0,
+          0,
+          0,
+          146
+        ]
+      ],
+      "binary_attack_accuracy": 33.31,
+      "binary_attack_f1": 4.74,
+      "binary_attack_recall": 2.44
+    },
+    {
+      "model_name": "Logistic Regression (Baseline)",
+      "latency_ms": 0.0001,
+      "throughput_fps": 12510425,
+      "threats_detected": 5022,
+      "total_evaluated": 15000,
+      "accuracy": 32.31,
+      "f1_weighted": 23.25,
+      "f1_macro": 13.1,
+      "precision_weighted": 28.24,
+      "recall_weighted": 32.31,
+      "confusion_matrix": [
+        [
+          4442,
+          5,
+          135,
+          0,
+          168,
+          41
+        ],
+        [
+          303,
+          0,
+          323,
+          0,
+          402,
+          21
+        ],
+        [
+          1864,
+          1,
+          271,
+          0,
+          1286,
+          0
+        ],
+        [
+          1563,
+          6,
+          493,
+          0,
+          492,
+          70
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1806,
+          12,
+          493,
+          0,
+          670,
+          133
+        ]
+      ],
+      "binary_attack_accuracy": 60.77,
+      "binary_attack_f1": 61.36,
+      "binary_attack_recall": 45.77
+    },
+    {
+      "model_name": "StudioFlowNet-Default (Custom)",
+      "latency_ms": 0.0045,
+      "throughput_fps": 222730,
+      "threats_detected": 2411,
+      "total_evaluated": 15000,
+      "accuracy": 20.38,
+      "f1_weighted": 11.32,
+      "f1_macro": 7.54,
+      "precision_weighted": 25.92,
+      "recall_weighted": 20.38,
+      "confusion_matrix": [
+        [
+          3004,
+          1787,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1003,
+          46,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3409,
+          13,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2615,
+          8,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2558,
+          549,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "binary_attack_accuracy": 24.19,
+      "binary_attack_f1": 9.89,
+      "binary_attack_recall": 6.11
+    },
+    {
+      "model_name": "StudioFlowNet-Tuned (Custom)",
+      "latency_ms": 0.0029,
+      "throughput_fps": 341128,
+      "threats_detected": 0,
+      "total_evaluated": 15000,
+      "accuracy": 31.94,
+      "f1_weighted": 15.46,
+      "f1_macro": 9.68,
+      "precision_weighted": 10.2,
+      "recall_weighted": 31.94,
+      "confusion_matrix": [
+        [
+          4791,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1049,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3422,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2624,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3114,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "binary_attack_accuracy": 31.94,
+      "binary_attack_f1": 0.0,
+      "binary_attack_recall": 0.0
+    }
+  ],
+  "in_domain_retrained": {
+    "train_samples": 11250,
+    "test_samples": 3750,
+    "classes_evaluated": [
+      "BENIGN",
+      "DDoS-HTTP_Flood",
+      "DDoS-SYN_Flood",
+      "PortScan",
+      "Web_Attack-SQLi"
+    ],
+    "models": [
+      {
+        "model_name": "DeepFlowGuardNet (Self-Model)",
+        "accuracy": 73.01,
+        "f1_weighted": 71.79,
+        "f1_macro": 60.1,
+        "precision_weighted": 72.57,
+        "recall_weighted": 73.01,
+        "roc_auc": 0.9199,
+        "train_time_sec": 3.97,
+        "latency_ms": 0.0043
+      },
+      {
+        "model_name": "StudioFlowNet-Default (Custom)",
+        "accuracy": 77.23,
+        "f1_weighted": 75.73,
+        "f1_macro": 64.39,
+        "precision_weighted": 78.61,
+        "recall_weighted": 77.23,
+        "roc_auc": 0.9386,
+        "train_time_sec": 3.38,
+        "latency_ms": 0.0023
+      },
+      {
+        "model_name": "StudioFlowNet-Tuned (Custom)",
+        "accuracy": 78.96,
+        "f1_weighted": 76.91,
+        "f1_macro": 64.95,
+        "precision_weighted": 81.97,
+        "recall_weighted": 78.96,
+        "roc_auc": 0.9476,
+        "train_time_sec": 5.38,
+        "latency_ms": 0.0032
+      },
+      {
+        "model_name": "Random Forest",
+        "accuracy": 80.88,
+        "f1_weighted": 79.72,
+        "f1_macro": 69.92,
+        "precision_weighted": 80.09,
+        "recall_weighted": 80.88,
+        "roc_auc": 0.9525,
+        "train_time_sec": 0.22,
+        "latency_ms": 0.0067
+      },
+      {
+        "model_name": "XGBoost",
+        "accuracy": 81.23,
+        "f1_weighted": 79.68,
+        "f1_macro": 68.95,
+        "precision_weighted": 80.32,
+        "recall_weighted": 81.23,
+        "roc_auc": 0.956,
+        "train_time_sec": 1.71,
+        "latency_ms": 0.0018
+      },
+      {
+        "model_name": "LightGBM",
+        "accuracy": 80.85,
+        "f1_weighted": 79.46,
+        "f1_macro": 68.95,
+        "precision_weighted": 79.71,
+        "recall_weighted": 80.85,
+        "roc_auc": 0.9558,
+        "train_time_sec": 0.41,
+        "latency_ms": 0.0073
+      },
+      {
+        "model_name": "MLP (Scikit-Learn)",
+        "accuracy": 77.6,
+        "f1_weighted": 76.36,
+        "f1_macro": 65.52,
+        "precision_weighted": 78.19,
+        "recall_weighted": 77.6,
+        "roc_auc": 0.9381,
+        "train_time_sec": 1.6,
+        "latency_ms": 0.001
+      },
+      {
+        "model_name": "Logistic Regression (Baseline)",
+        "accuracy": 61.71,
+        "f1_weighted": 57.79,
+        "f1_macro": 47.21,
+        "precision_weighted": 56.43,
+        "recall_weighted": 61.71,
+        "roc_auc": 0.859,
+        "train_time_sec": 0.18,
+        "latency_ms": 0.0001
+      }
+    ],
+    "zero_day_retrained": {
+      "benign_train_samples": 3593,
+      "autoencoder_roc_auc": 0.8077,
+      "iforest_roc_auc": 0.7502,
+      "hybrid_roc_auc": 0.764,
+      "hybrid_f1": 0.0699,
+      "hybrid_recall": 0.0364
+    }
+  },
+  "zero_day_evaluation": {
+    "anomalies_detected": 14999,
+    "mean_hybrid_score": 77.0,
+    "p95_ae_mse": 53142664.0,
+    "autoencoder_roc_auc": 0.5,
+    "iforest_roc_auc": 0.6361,
+    "hybrid_roc_auc": 0.636,
+    "hybrid_f1": 0.8099
+  },
+  "xai_benchmark": {
+    "samples_explained": 10,
+    "mean_ig_completeness_error": 0.48921,
+    "mean_se_active_channels": 31.6,
+    "counterfactual_success_rate_pct": 0.0,
+    "mean_cf_l1_distance": 10.044,
+    "mean_xai_ms": 246.5
+  },
+  "llm_benchmark": [
+    {
+      "provider": "Local RAG Engine",
+      "ok": true,
+      "model": "TF-IDF Bi-Gram + Structured Synthesis",
+      "source": "Offline mode",
+      "latency_ms": 3.1,
+      "top_rag_similarity": 0.1854,
+      "chars_generated": 1026
+    },
+    {
+      "provider": "Ollama (On-Prem)",
+      "ok": true,
+      "model": "Ollama (qwen2.5:3b)",
+      "latency_ms": 1679.7,
+      "top_rag_similarity": 0.1854,
+      "chars_generated": 888
+    },
+    {
+      "provider": "Google Gemini",
+      "ok": false,
+      "model": "gemini-3.5-flash-lite (no --gemini-key)",
+      "latency_ms": 0,
+      "top_rag_similarity": null
+    }
+  ]
+}

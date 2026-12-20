@@ -1,0 +1,232 @@
+{
+  "CIC-IDS2017 Baseline (Holdout)": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.975,
+      "weighted_f1": 0.975,
+      "macro_f1": 0.9687,
+      "latency_ms": 0.0235
+    },
+    "Random Forest": {
+      "accuracy": 0.9958,
+      "weighted_f1": 0.9959,
+      "macro_f1": 0.9949,
+      "latency_ms": 0.1153
+    },
+    "XGBoost": {
+      "accuracy": 1.0,
+      "weighted_f1": 1.0,
+      "macro_f1": 1.0,
+      "latency_ms": 0.0107
+    },
+    "LightGBM": {
+      "accuracy": 0.9958,
+      "weighted_f1": 0.9959,
+      "macro_f1": 0.9949,
+      "latency_ms": 0.016
+    },
+    "MLP": {
+      "accuracy": 0.9833,
+      "weighted_f1": 0.9836,
+      "macro_f1": 0.9796,
+      "latency_ms": 0.0023
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9375,
+      "weighted_f1": 0.9372,
+      "macro_f1": 0.9362,
+      "latency_ms": 0.0005
+    }
+  },
+  "CIC-IDS2017 Friday DDoS (Real Kaggle)": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.3925,
+      "weighted_f1": 0.3277,
+      "macro_f1": 0.1893,
+      "latency_ms": 0.0042
+    },
+    "Random Forest": {
+      "accuracy": 0.9935,
+      "weighted_f1": 0.9962,
+      "macro_f1": 0.3983,
+      "latency_ms": 0.0027
+    },
+    "XGBoost": {
+      "accuracy": 0.9935,
+      "weighted_f1": 0.9962,
+      "macro_f1": 0.3983,
+      "latency_ms": 0.0019
+    },
+    "LightGBM": {
+      "accuracy": 0.9935,
+      "weighted_f1": 0.9962,
+      "macro_f1": 0.3983,
+      "latency_ms": 0.0059
+    },
+    "MLP": {
+      "accuracy": 0.9855,
+      "weighted_f1": 0.9921,
+      "macro_f1": 0.3304,
+      "latency_ms": 0.0005
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9279,
+      "weighted_f1": 0.9521,
+      "macro_f1": 0.3157,
+      "latency_ms": 0.0001
+    }
+  },
+  "UNSW-NB15 Cross-Domain": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.2008,
+      "weighted_f1": 0.1112,
+      "macro_f1": 0.0583,
+      "latency_ms": 0.0044
+    },
+    "Random Forest": {
+      "accuracy": 0.3194,
+      "weighted_f1": 0.1546,
+      "macro_f1": 0.0968,
+      "latency_ms": 0.0027
+    },
+    "XGBoost": {
+      "accuracy": 0.3194,
+      "weighted_f1": 0.1546,
+      "macro_f1": 0.0968,
+      "latency_ms": 0.002
+    },
+    "LightGBM": {
+      "accuracy": 0.2361,
+      "weighted_f1": 0.1643,
+      "macro_f1": 0.0857,
+      "latency_ms": 0.0054
+    },
+    "MLP": {
+      "accuracy": 0.3263,
+      "weighted_f1": 0.1734,
+      "macro_f1": 0.1146,
+      "latency_ms": 0.0005
+    },
+    "Logistic Regression": {
+      "accuracy": 0.3231,
+      "weighted_f1": 0.2325,
+      "macro_f1": 0.131,
+      "latency_ms": 0.0001
+    }
+  },
+  "CSE-CIC-IDS2018 Cross-Year (Real Kaggle)": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.4259,
+      "weighted_f1": 0.2545,
+      "macro_f1": 0.1991,
+      "latency_ms": 0.0065
+    },
+    "Random Forest": {
+      "accuracy": 0.4932,
+      "weighted_f1": 0.3882,
+      "macro_f1": 0.2096,
+      "latency_ms": 0.0035
+    },
+    "XGBoost": {
+      "accuracy": 0.57,
+      "weighted_f1": 0.547,
+      "macro_f1": 0.3815,
+      "latency_ms": 0.0031
+    },
+    "LightGBM": {
+      "accuracy": 0.5731,
+      "weighted_f1": 0.5527,
+      "macro_f1": 0.2889,
+      "latency_ms": 0.0069
+    },
+    "MLP": {
+      "accuracy": 0.4934,
+      "weighted_f1": 0.4141,
+      "macro_f1": 0.2247,
+      "latency_ms": 0.0007
+    },
+    "Logistic Regression": {
+      "accuracy": 0.4292,
+      "weighted_f1": 0.3661,
+      "macro_f1": 0.2137,
+      "latency_ms": 0.0001
+    }
+  },
+  "Adversarial Jitter (20% Timing Drift)": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.975,
+      "weighted_f1": 0.975
+    },
+    "Random Forest": {
+      "accuracy": 0.9625,
+      "weighted_f1": 0.9581
+    },
+    "XGBoost": {
+      "accuracy": 1.0,
+      "weighted_f1": 1.0
+    },
+    "LightGBM": {
+      "accuracy": 0.975,
+      "weighted_f1": 0.9732
+    },
+    "MLP": {
+      "accuracy": 0.9792,
+      "weighted_f1": 0.9794
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9417,
+      "weighted_f1": 0.9416
+    }
+  },
+  "Adversarial Jitter (40% Heavy Drift)": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.975,
+      "weighted_f1": 0.975
+    },
+    "Random Forest": {
+      "accuracy": 0.9583,
+      "weighted_f1": 0.9541
+    },
+    "XGBoost": {
+      "accuracy": 1.0,
+      "weighted_f1": 1.0
+    },
+    "LightGBM": {
+      "accuracy": 0.975,
+      "weighted_f1": 0.9739
+    },
+    "MLP": {
+      "accuracy": 0.9792,
+      "weighted_f1": 0.9794
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9292,
+      "weighted_f1": 0.929
+    }
+  },
+  "TLS Padding Perturbation (+20% Length Morphing)": {
+    "DeepFlowGuardNet": {
+      "accuracy": 0.975,
+      "weighted_f1": 0.975
+    },
+    "Random Forest": {
+      "accuracy": 0.9958,
+      "weighted_f1": 0.9959
+    },
+    "XGBoost": {
+      "accuracy": 1.0,
+      "weighted_f1": 1.0
+    },
+    "LightGBM": {
+      "accuracy": 0.9958,
+      "weighted_f1": 0.9959
+    },
+    "MLP": {
+      "accuracy": 0.9833,
+      "weighted_f1": 0.9836
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9375,
+      "weighted_f1": 0.9372
+    }
+  }
+}
