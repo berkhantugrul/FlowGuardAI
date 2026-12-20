@@ -1,8 +1,9 @@
-# Explicitly excluded document formats (user request)
+# Explicitly excluded document formats (keep only root README.md)
 *.pptx
 *.docx
 *.doc
 *.md
+!README.md
 
 # Large raw Kaggle datasets (exceed GitHub 100 MB file limit)
 data/ids-intrusion-csv/
